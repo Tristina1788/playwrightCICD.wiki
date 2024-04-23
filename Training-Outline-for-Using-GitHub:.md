@@ -18,10 +18,10 @@ Provides visibility into project activity, metrics, and trends, aiding in projec
 - Configuring Git with your GitHub credentials.
 - Setting up SSH keys for secure authentication (optional but recommended).
 
-3. Basic Git Concepts:
+**3. Basic Git Concepts:**
 - Understanding Git basics: repositories, commits, branches, merges, etc.
 - Getting familiar with Git commands for common version control tasks: git init, git clone, git add, git commit, git push, git pull, git branch, git merge, etc.
 - Using Git workflows: centralized workflow, feature branch workflow, GitFlow, etc.
 
-4. Working with GitHub Repositories:
+**4. Working with GitHub Repositories:**
 - Introdues Code/Issues/PullRequest/Actions/Projects/Wiki/Security/Insight/Settings
